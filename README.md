@@ -1,4 +1,5 @@
 # My theme
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/5d501743-197f-4033-abdd-91fa8842b518" />
 
 ## Install
 
