@@ -17,5 +17,6 @@
         "path": "./themes/my-color-theme.json"
       }
     ]
-  }
+  },
+  "repository": "https://github.com/adam-kwiatkowski/vscode-theme"
 }
